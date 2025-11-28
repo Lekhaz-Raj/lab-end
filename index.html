@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Course List Drag & Drop</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    #courseList { list-style-type: none; padding: 0; max-width: 300px; }
+    #courseList li {
+      padding: 10px; margin-bottom: 5px; border: 1px solid #ccc;
+      cursor: move; background-color: #f9f9f9;
+    }
+    #courseList li.dragging { opacity: 0.5; border-style: dashed; }
+    #orderDisplay { margin-top: 20px; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <h1>Course List (Drag & Drop)</h1>
+  <p>Drag the courses to rearrange their order.</p>
+
+  <ul id="courseList">
+    <li draggable="true">Data Structures</li>
+    <li draggable="true">Operating Systems</li>
+    <li draggable="true">Database Management Systems</li>
+    <li draggable="true">Computer Networks</li>
+    <li draggable="true">Software Engineering</li>
+  </ul>
+
+  <div id="orderDisplay"></div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
